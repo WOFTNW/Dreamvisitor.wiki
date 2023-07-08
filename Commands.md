@@ -72,7 +72,7 @@ Update Discord role based on in-game team. Running this command without a player
 - Usage: `/tribeupdate [player]`
 - Permission: OP
 
-## user:
+## user
 Get the details of a player, even if they are offline.
 - Usage: `/user <username>`
 - Permission: `dreamvisitor.user`
@@ -125,4 +125,14 @@ Broadcast a message to the Minecraft server.
 ## panic
 Kick all players from the server and set the player limit to 0. This will _not_ ask for confirmation.
 - Usage: `/panic`
+- Permission: Administrator
+
+## link
+Link a Discord account to a Minecraft account.
+- Usage: `/link <user> <username>`
+- Permission: Administrator
+
+## user
+Get the details of a user.
+- Usage: -`/user <user>`
 - Permission: Administrator
