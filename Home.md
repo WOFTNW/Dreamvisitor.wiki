@@ -1,2 +1,2 @@
 # Welcome to the Dreamvisitor Wiki!
-This is currently being built.
+Use the directory on the sidebar to navigate between pages.
