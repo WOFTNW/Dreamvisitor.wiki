@@ -11,8 +11,9 @@ Let certain players bypass chat pause.
 - Permission: `dreamvisitor.pausechat`
 
 ## radio
-Sends a message to all players with the `Staff` scoreboard tag.
+Sends a message to all players with the `dreamvisitor.radio` permission.
 - Usage: `/radio <message>`
+- Permission: `dreamvisitor.radio`
 
 ## aradio
 Sends a message to all OPs.
