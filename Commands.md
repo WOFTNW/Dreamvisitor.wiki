@@ -1,0 +1,128 @@
+# Minecraft
+
+## pausechat
+Pauses chat for non-OPs. Players will not be able to send messages, use `/me`, or communicat through the game chat channel.
+- Usage: `/pausechat`
+- Permission: `dreamvisitor.pausechat`
+
+## pausebypass
+Let certain players bypass chat pause.
+- Usage: `/pausebypass <add|remove|list> [player]`
+- Permission: `dreamvisitor.pausechat`
+
+## radio
+Sends a message to all players with the `Staff` scoreboard tag.
+- Usage: `/radio <message>`
+
+## aradio
+Sends a message to all OPs.
+- Usage: `/aradio <message>`
+- Permission: Operator
+
+## tagradio
+Sends a messages to all players with specified tag.
+- Usage: `/tagradio <tag> <message>`
+- Permission: `dreamvisitor.tagradio`
+
+## discord
+Toggles Discord message visibility.
+- Usage: `/discord`
+
+## zoop
+Vanish from Discord. Will send a _Player left the game_ message and remove you from Discord `/list`
+- Usage: `/zoop`
+- Permission: `dreamvisitor.zoop`
+
+## softwhitelist
+Add or remove a player to/from the soft whitelist. This acts as another whitelist 'layer' so that the main whitelist does not need to be modified.
+- Usage: `/softwhitelist <add|remove|list|on|off> [player]`
+- Permission: `dreamvisitor.softwhitelist`
+
+## playerlimit
+Override server player limit.
+- Usage: `/playerlimit <number of players (set -1 to disable)>`
+- Permission: `dreamvisitor.playerlimit`
+
+## togglepvp
+Globally disable PvP.
+- Usage: `/togglepvp`
+- Permission: `dreanvisitor.togglepvp`
+
+## sethub
+Set the hub location to teleport to with `/hub`. Must be run by a player.
+- Usage: `/sethub`
+- Permission: OP
+
+## hub
+Teleport to the hub location.
+- Usage: `/hub`
+
+## panic
+Kicks all players and sets the player limit override to 0. You must run the command twice within 3 seconds to initiate the panic.
+- Usage: `/panic`
+- Permission: `dreamvisitor.panic`
+
+## itemblacklist
+Access the item blacklist GUI. Items added to the blacklist will be removed from player inventories.
+- Usage: `/itemblacklist`
+- Permission: `dreamvisitor.itemblacklist`
+
+## tribeupdate
+Update Discord role based on in-game team. Running this command without a player argument will select the nearest player.
+- Usage: `/tribeupdate [player]`
+- Permission: OP
+
+## user:
+Get the details of a player, even if they are offline.
+- Usage: `/user <username>`
+- Permission: `dreamvisitor.user`
+
+# Discord
+
+## setgamechat
+Set the channel that game chat occurs in.
+- Usage: `/setgamechat <channel>`
+- Permission: Administrator
+
+## setlogchat
+Set the channel that logs Minecraft activity.
+- Usage: `/setlogchat <channel>`
+- Permission: Administrator
+
+## setwhitelist
+Set the channel that whitelists players.
+- Usage: `/setwhitelist <channel>`
+- Permission: Administrator
+
+## setrole
+Set a role.
+- Usage: `/setrole <type> <role>`
+- Permission: Administrator
+
+## list
+List online players.
+- Usage: `/list`
+
+## tempban
+Tempban an online player from the Minecraft server.
+- Usage: `/tempban <username> <hours> <reason>`
+- Permission: Administrator
+
+## msg
+Message a player on the Minecraft server.
+- Usage: `/msg <username> <message>`
+
+## activity
+Set the bot activity. This does not save through restarts!
+- Usage: `/activity <type> <activity>`
+- Permission: Administrator
+
+## broadcast
+Broadcast a message to the Minecraft server.
+- Usage: `/broadcast <message>`
+- Permission: Administrator
+
+## panic
+Kick all players from the server and set the player limit to 0. This will _not_ ask for confirmation.
+- Usage: `/panic`
+- Permission: Administrator
