@@ -1,7 +1,7 @@
 # Minecraft
 
 ## pausechat
-Pauses chat for non-OPs. Players will not be able to send messages, use `/me`, or communicat through the game chat channel.
+Pauses chat for non-OPs. Players will not be able to send messages, use `/me`, use OpenRP, or communicate through the game chat channel.
 - Usage: `/pausechat`
 - Permission: `dreamvisitor.pausechat`
 
@@ -35,19 +35,19 @@ Vanish from Discord. Will send a _Player left the game_ message and remove you f
 - Permission: `dreamvisitor.zoop`
 
 ## softwhitelist
-Add or remove a player to/from the soft whitelist. This acts as another whitelist 'layer' so that the main whitelist does not need to be modified.
+Manage the soft whitelist.
 - Usage: `/softwhitelist <add|remove|list|on|off> [player]`
 - Permission: `dreamvisitor.softwhitelist`
 
 ## playerlimit
 Override server player limit.
-- Usage: `/playerlimit <number of players (set -1 to disable)>`
+- Usage: `/playerlimit [number of players (set -1 to disable)]`
 - Permission: `dreamvisitor.playerlimit`
 
 ## togglepvp
 Globally disable PvP.
 - Usage: `/togglepvp`
-- Permission: `dreanvisitor.togglepvp`
+- Permission: `dreamvisitor.togglepvp`
 
 ## sethub
 Set the hub location to teleport to with `/hub`. Must be run by a player.
