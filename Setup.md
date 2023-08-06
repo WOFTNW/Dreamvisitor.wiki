@@ -24,8 +24,6 @@ With the bot active, the channels and roles must now be set. You'll need the fol
 
 You'll also need the following roles _below Dreamvisitor in the hierarchy_:
 
-- A role for users who have not yet been whitelisted (step 3)
-- A role for users who have been whitelisted (member)
 - A role for each of the 10 Wings of Fire tribes
 
 This can be done manually in `config.yml` or automatically using the `setgamechat`, `setlogchat`, `setwhitelist`, and `setrole` commands. The `setlogchat` command in particular determines Dreamvisitor's default guild (the Discord server the bot operates in). **Dreamvisitor is intended to operate in one Discord server at a time.**
