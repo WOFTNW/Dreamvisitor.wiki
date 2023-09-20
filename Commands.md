@@ -68,6 +68,11 @@ Access the item blacklist GUI. Items added to the blacklist will be removed from
 - Usage: `/itemblacklist`
 - Permission: `dreamvisitor.itemblacklist`
 
+## tribeupdate
+Update a user's Discord roles based on their in-game tribe.
+- Usage: `/tribeupdate <username>`
+- Permission: `OP`
+
 ## user
 Get the details of a player, even if they are offline.
 - Usage: `/user <username>`
