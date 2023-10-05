@@ -5,7 +5,6 @@
 - [[Setup | Setup]]
 - [[Configuration | Configuration]]
 - [[Commands | Commands]]
-- [[Permissions]]
 
 **The Details**
 
