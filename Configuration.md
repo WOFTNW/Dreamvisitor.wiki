@@ -12,6 +12,16 @@ debug: false
 # Default: BOT_TOKEN
 bot-token: BOT_TOKEN
 
+# Website URL
+# The URL for the whitelisting website.
+# Default: "https://woftnw.duckdns.org"
+website-url: "https://woftnw.duckdns.org"
+
+# Whether web whitelisting is enabled or not
+# This can be set with the /toggleweb Discord command.
+# Default: true
+web-whitelist: true
+
 # The channel ID of the game chat.
 # This can be set on Discord with /setgamechat
 # Default: 880269118975119410
@@ -41,28 +51,10 @@ triberoles:
   - 964773212321882132
   - 660599708145942581
 
-# The role IDs of tribes on the tribe server.
-sisterTribeRoles:
-  - 1103730791181197332
-  - 1103730830427303946
-  - 1103730855324680224
-  - 1103730876212322354
-  - 1103730892205207602
-  - 1103734734179270729
-  - 1103730908974026822
-  - 1103730925185024074
-  - 1103730937788907570
-  - 1103730953630789774
-
 # The guild ID of the tribe server.
 # This will allow Dreamvistor to sync roles across servers.
 # Default: 1103730296068788358
 tribeGuildID: 1103730296068788358
-
-# The ID of the user tracker spreadsheet.
-# This is the long string of random character in a Google Sheets link.
-# Default: 1Tz3_JRr214ia_mHrgqwT4uANcwAzUyjXgTgNSWxKiqg
-userSpreadsheet: 1Tz3_JRr214ia_mHrgqwT4uANcwAzUyjXgTgNSWxKiqg
 
 # Whether chat is paused or not.
 # This can be toggled in Minecraft with /pausechat
