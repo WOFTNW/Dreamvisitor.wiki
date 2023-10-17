@@ -56,7 +56,8 @@ Set the hub location to teleport to with `/hub`. Must be run by a player.
 
 ## hub
 Teleport to the hub location.
-- Usage: `/hub`
+- Usage: `/hub [selector]`
+- Permission: `dreamvisitor.hub`
 
 ## panic
 Kicks all players and sets the player limit override to 0. You must run the command twice within 3 seconds to initiate the panic.
@@ -77,6 +78,11 @@ Update a user's Discord roles based on their in-game tribe.
 Get the details of a player, even if they are offline.
 - Usage: `/user <username>`
 - Permission: `dreamvisitor.user`
+
+## invswap
+Swap between two inventories.
+- Usage: `/invswap`
+- Permission: `dreamvisitor.invswap`
 
 # Discord
 
