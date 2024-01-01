@@ -14,3 +14,4 @@
 - [[Soft Whitelist]]
 - [[Pause Chat | Pause Chat]]
 - [[Discord Bridge | Discord Bridge]]
+- [[Other | Other]]
