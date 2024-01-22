@@ -53,6 +53,11 @@ Sends a message to all players with the `dreamvisitor.radio` permission.
 - Usage: `/radio <message>`
 - Permission: `dreamvisitor.radio`
 
+## sandbox
+Manage Creative Mode sandboxing.
+- Usage: `/sandbox [player] [on|off]`
+- Permission: `dreamvisitor.sandbox`
+
 ## schedulerestart
 Schedule a server restart when no players are online.
 - Usage: `/schedulerestart`
