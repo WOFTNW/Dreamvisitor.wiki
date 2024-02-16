@@ -1,0 +1,3 @@
+Moon Globes can be created with the `moonglobe` command. Syntax: `moonglobe [remove <targets> | create <targets> [<x> <y> <z> [max-distance]]]`
+
+A player may only have one moon globe at a time. Each moon globe has an origin and a maximum distance. By default, the maximum distance is 256 blocks. If a moon globe (not the player) moves beyond that distance, it will be removed. It will also be removed if the player moves to a different dimension. It will *not* be removed if the player disconnects, though it will disappear until the player reconnects. Moon globes are not saved, so they will be deleted upon a server shutdown.
