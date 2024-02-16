@@ -15,4 +15,5 @@
 - [[Pause Chat]]
 - [[Discord Bridge]]
 - [[Sandbox]]
+- [[Moon Globes]]
 - [[Other]]
