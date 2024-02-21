@@ -13,7 +13,6 @@
 - [[Automatic Whitelist | Whitelisting]]
 - [[Soft Whitelist]]
 - [[Pause Chat]]
-- [[Discord Bridge]]
 - [[Sandbox]]
 - [[Moon Globes]]
 - [[Other]]
