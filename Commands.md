@@ -63,6 +63,11 @@ Schedule a server restart when no players are online.
 - Usage: `/schedulerestart`
 - Permission: Operator
 
+## setback
+Set the last location of a player in EssentialsX.
+- Usage: `/setback <playerTargets> [<x> <y> <z> [<pitch> <yaw> [<world>]]]`
+- Permission: Operator
+
 ## sethub
 Set the hub location to teleport to with `/hub`. Must be run by a player.
 - Usage: `/sethub`
