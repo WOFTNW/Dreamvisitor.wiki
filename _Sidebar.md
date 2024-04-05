@@ -15,4 +15,6 @@
 - [[Pause Chat]]
 - [[Sandbox]]
 - [[Moon Globes]]
+- [[Alt Tracker]]
+- [[Infraction Tracker]]
 - [[Other]]
