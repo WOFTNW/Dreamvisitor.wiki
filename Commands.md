@@ -15,7 +15,7 @@ Open Dreamvisitor settings.
 
 ## hub
 Teleport to the hub location.
-- Usage: `/hub [selector]`
+- Usage: `/hub [<targets>]`
 - Permission: `dreamvisitor.hub`
 
 ## invswap
@@ -28,9 +28,14 @@ Access the item blacklist GUI. Items added to the blacklist will be removed from
 - Usage: `/itemblacklist`
 - Permission: `dreamvisitor.itemblacklist`
 
+## moonglobe
+Manage moon globes.
+- Usage: `/moonglobe [remove <targets> | create <targets> [<x> <y> <z> [max-distance]]]`
+- Permission: `dreamvisitor.moonglobes`
+
 ## pausebypass
 Let certain players bypass chat pause.
-- Usage: `/pausebypass <add|remove|list> [player]`
+- Usage: `/pausebypass [add <player> | remove <player> | list]`
 - Permission: `dreamvisitor.pausechat`
 
 ## panic
@@ -45,7 +50,7 @@ Pauses chat for non-OPs. Players will not be able to send messages, use `/me`, u
 
 ## playerlimit
 Override server player limit.
-- Usage: `/playerlimit [limit]`
+- Usage: `/playerlimit [<new limit>]`
 - Permission: `dreamvisitor.playerlimit`
 
 ## radio
@@ -55,7 +60,7 @@ Sends a message to all players with the `dreamvisitor.radio` permission.
 
 ## sandbox
 Manage Creative Mode sandboxing.
-- Usage: `/sandbox [player] [on|off]`
+- Usage: `/sandbox [<player> [on | off]]`
 - Permission: `dreamvisitor.sandbox`
 
 ## schedulerestart
@@ -65,7 +70,7 @@ Schedule a server restart when no players are online.
 
 ## setback
 Set the last location of a player in EssentialsX.
-- Usage: `/setback <playerTargets> [<x> <y> <z> [<pitch> <yaw> [<world>]]]`
+- Usage: `/setback <player targets> [<x> <y> <z> [<pitch> <yaw> [<world>]]]`
 - Permission: Operator
 
 ## sethub
@@ -75,16 +80,21 @@ Set the hub location to teleport to with `/hub`. Must be run by a player.
 
 ## setmotd
 Set the MOTD shown in the server list. Does not persist through restarts.
-- Usage: `/setmotd [MOTD]`
+- Usage: `/setmotd [<new MOTD>]`
 - Permission: `dreamvisitor.setmotd`
 
 ## softwhitelist
 Manage the soft whitelist.
-- Usage: `/softwhitelist <add|remove|list|on|off> [player]`
+- Usage: `/softwhitelist [add <player> | remove <player> | list | on | off]`
 - Permission: `dreamvisitor.softwhitelist`
 
+## synctime
+Sync time across worlds.
+- Usage: `/synctime [<world name>]`
+- Permission: `dreamvisitor.synctime`
+
 ## tagradio
-Sends a messages to all players with specified tag.
+Sends a message to all players with specified tag.
 - Usage: `/tagradio <tag> <message>`
 - Permission: `dreamvisitor.tagradio`
 
@@ -119,22 +129,22 @@ Vanish from Discord. Will send a _Player left the game_ message and remove you f
 
 ## setgamechat
 Set the channel that game chat occurs in.
-- Usage: `/setgamechat <channel>`
+- Usage: `/setgamechat <Channel: channel>`
 - Permission: Administrator
 
 ## setlogchat
 Set the channel that logs Minecraft activity.
-- Usage: `/setlogchat <channel>`
+- Usage: `/setlogchat <Channel: channel>`
 - Permission: Administrator
 
 ## setwhitelist
 Set the channel that whitelists players.
-- Usage: `/setwhitelist <channel>`
+- Usage: `/setwhitelist <Channel: channel>`
 - Permission: Administrator
 
 ## setrole
 Set a role.
-- Usage: `/setrole <type> <role>`
+- Usage: `/setrole <String: type> <Role: role>`
 - Permission: Administrator
 
 ## list
@@ -143,21 +153,21 @@ List online players.
 
 ## tempban
 Tempban an online player from the Minecraft server.
-- Usage: `/tempban <username> <hours> <reason>`
+- Usage: `/tempban <String: username> <Int: hours> <String: reason>`
 - Permission: Administrator
 
 ## msg
 Message a player on the Minecraft server.
-- Usage: `/msg <username> <message>`
+- Usage: `/msg <String: username> <String: message>`
 
 ## activity
 Set the bot activity. This does not save through restarts!
-- Usage: `/activity <type> <activity>`
+- Usage: `/activity <String: type> <String: activity>`
 - Permission: Administrator
 
 ## broadcast
 Broadcast a message to the Minecraft server.
-- Usage: `/broadcast <message>`
+- Usage: `/broadcast <String: message>`
 - Permission: Administrator
 
 ## panic
@@ -167,10 +177,24 @@ Kick all players from the server and set the player limit to 0. This will _not_ 
 
 ## link
 Link a Discord account to a Minecraft account.
-- Usage: `/link <user> <username>`
+- Usage: `/link <User: user> <String: username>`
 - Permission: Administrator
 
 ## user
 Get the details of a user.
-- Usage: -`/user <user>`
+- Usage: `/user <User: user>`
+- Permission: Administrator
+
+## warn
+Warn a member.
+- Usage: `/warn <User: member> <Int: value> <Bool: silent> [String: reason]`
+- Permission: Administrator
+
+## alts
+Manage the alt tracker.
+- Usage: `/alts [link <User: parent> <User: child> | get <User: user>]`
+- Permission: Administrator
+
+## infractions
+- Usage: `/infractions <User: user>`
 - Permission: Administrator
