@@ -18,4 +18,5 @@
 - [[Alt Tracker]]
 - [[Infraction Tracker]]
 - [[Mail System]]
+- [[Discord Economy]]
 - [[Other]]
