@@ -1,112 +1,156 @@
 # Minecraft
 
 ## aradio
-Sends a message to all OPs.
-- Usage: `/aradio <message>`
+Sends a message to all operators.
+- Usage: `/aradio <message>...`
 - Permission: Operator
 
 ## discord
-Toggles Discord message visibility.
+Toggle whether messages from the Discord chat bridge appear in your chat.
 - Usage: `/discord`
 
 ## dvset
-Open Dreamvisitor settings.
+Manage your Dreamvisitor settings.
 - Usage: `/dvset`
+- Permission: `/dreamvisitor.userset`
 
 ## hub
-Teleport to the hub location.
-- Usage: `/hub [<targets>]`
+Teleport entities to the hub location.
+- Usage: `/hub`
 - Permission: `dreamvisitor.hub`
+- Usage: `/hub [entities]`
+- Permission: `dreamvisitor.hub.select`
 
 ## invswap
-Swap between two inventories.
+Swap between two different inventories.
 - Usage: `/invswap`
 - Permission: `dreamvisitor.invswap`
 
-## itemblacklist
-Access the item blacklist GUI. Items added to the blacklist will be removed from player inventories.
-- Usage: `/itemblacklist`
-- Permission: `dreamvisitor.itemblacklist`
+## itembanlist
+Open the item ban list inventory GUI
+- Usage: `/itembanlist`
+- Permission: `dreamvisitor.itembanlist`
 
 ## moonglobe
-Manage moon globes.
-- Usage: `/moonglobe [remove <targets> | create <targets> [<x> <y> <z> [max-distance]]]`
+Create and remove moon globes to/from players.
 - Permission: `dreamvisitor.moonglobes`
-
-## pausebypass
-Let certain players bypass chat pause.
-- Usage: `/pausebypass [add <player> | remove <player> | list]`
-- Permission: `dreamvisitor.pausechat`
+### remove
+- Usage: `/moonglobe remove <players>`
+### create
+- Usage: `/moonglobe create <players> <location> <maxDistance>`
 
 ## panic
-Kicks all players and sets the player limit override to 0. You must run the command twice within 3 seconds to initiate the panic.
+Kicks all non-operators from the server and sets the player limit to 0.
 - Usage: `/panic`
 - Permission: `dreamvisitor.panic`
 
+## parcel
+Manage the mail economy mini-game system.
+### cancel
+- Usage: `/parcel cancel`
+- Permission: `dreamvisitor.mail.play`
+### locations
+- Permission: `dreamvisitor.mail.play`
+  #### add
+  - Usage: `/parcel locations add <position> <name> <weight> <homeTribe>`
+  #### remove
+  - Usage: `/parcel locations remove <name>`
+  #### list
+  - Usage: `/parcel locations list`
+### delivery
+- Permission: `dreamvisitor.mail.play`
+  #### terminal
+  - Usage: `/parcel delivery terminal <players>`
+  #### add
+  - Usage: `/parcel delivery add <players> <start> <end>`
+  #### remove
+  - Usage: `/parcel delivery add <remove>`
+  #### list
+  - Usage: `/parcel delivery list`
+
+## pausebypass
+Allow players to chat even when chat is paused
+- Permission: `dreamvisitor.pausechat`
+### add
+- Usage: `/pausebypass add <players>`
+### remove
+- Usage: `/pausebypass remove <players>`
+### list
+- Usage: `/pausebypass list`
+
 ## pausechat
-Pauses chat for non-OPs. Players will not be able to send messages, use `/me`, use OpenRP, or communicate through the game chat channel.
+Suppresses messages from players and the Discord chat bridge.
 - Usage: `/pausechat`
 - Permission: `dreamvisitor.pausechat`
 
 ## playerlimit
-Override server player limit.
-- Usage: `/playerlimit [<new limit>]`
+Override the server player limit.
+- Usage: `/playerlimit [newLimit]`
 - Permission: `dreamvisitor.playerlimit`
 
 ## radio
-Sends a message to all players with the `dreamvisitor.radio` permission.
-- Usage: `/radio <message>`
+Send a message to all other players who can access the radio.
+- Usage: `/radio <message>...`
 - Permission: `dreamvisitor.radio`
 
 ## sandbox
-Manage Creative Mode sandboxing.
-- Usage: `/sandbox [<player> [on | off]]`
+Manage players' access to Sandbox Mode.
+- Usage: `/sandbox <player> [on | off]`
 - Permission: `dreamvisitor.sandbox`
 
 ## schedulerestart
-Schedule a server restart when no players are online.
+Schedule the server to restart when no players are online.
 - Usage: `/schedulerestart`
 - Permission: Operator
 
 ## setback
-Set the last location of a player in EssentialsX.
-- Usage: `/setback <player targets> [<x> <y> <z> [<pitch> <yaw> [<world>]]]`
-- Permission: Operator
+Set a player's last EssentialsX location.
+- Usage: `/setback <players> [location] [rotation] [world]`
+- Permission: `dreamvisitor.setback`
 
 ## sethub
-Set the hub location to teleport to with `/hub`. Must be run by a player.
-- Usage: `/sethub`
-- Permission: OP
+Set the location to teleport to when executing /hub.
+- Usage: `/sethub [location] [rotation] [world]`
+- Permission: Operator
 
 ## setmotd
-Set the MOTD shown in the server list. Does not persist through restarts.
-- Usage: `/setmotd [<new MOTD>]`
+Set or reset the server MOTD.
+- Usage: `/setmotd [newMotd...]`
 - Permission: `dreamvisitor.setmotd`
 
 ## softwhitelist
 Manage the soft whitelist.
-- Usage: `/softwhitelist [add <player> | remove <player> | list | on | off]`
 - Permission: `dreamvisitor.softwhitelist`
+### add
+- Usage: `/softwhitelist add <player>`
+### remove
+- Usage: `/softwhitelist remove <player>`
+### list
+- Usage: `/softwhitelist list`
+### on
+- Usage: `/softwhitelist on`
+### off
+- Usage: `/softwhitelist off`
 
 ## synctime
-Sync time across worlds.
-- Usage: `/synctime [<world name>]`
+Sync time across all worlds.
+- Usage: `/synctime [world]`
 - Permission: `dreamvisitor.synctime`
 
 ## tagradio
-Sends a message to all players with specified tag.
+Send a message to all players with a given tag.
 - Usage: `/tagradio <tag> <message>`
 - Permission: `dreamvisitor.tagradio`
 
-## tribeupdate
-Update a user's Discord roles based on their in-game tribe.
-- Usage: `/tribeupdate <username>`
-- Permission: `OP`
-
 ## togglepvp
-Globally disable PvP.
+Toggle whether PvP is enabled or disabled.
 - Usage: `/togglepvp`
 - Permission: `dreamvisitor.togglepvp`
+
+## tribeupdate
+Update the roles of a player based on their tribe.
+- Usage: `/tribeupdate <players>`
+- Permission: `dreamvisitor.tribeupdate`
 
 ## unwax
 Unwax the sign you are looking at.
@@ -114,87 +158,167 @@ Unwax the sign you are looking at.
 - Permission: `dreamvisitor.unwax`
 
 ## user
-Get the details of a player, even if they are offline.
-- Usage: `/user <username>`
+Get details of a player, online or offline.
+- Usage: `/user <player>`
 - Permission: `dreamvisitor.user`
 
 ## zoop
-Vanish from Discord. Will send a _Player left the game_ message and remove you from Discord `/list`
+Sends a fake leave message to Discord and hides you from the list command.
 - Usage: `/zoop`
-- Permission: `dreamvisitor.zoop`
-
-==
+- Permission: `dreamvisitor.set.zoop`
 
 # Discord
 
-## setgamechat
-Set the channel that game chat occurs in.
-- Usage: `/setgamechat <Channel: channel>`
-- Permission: Administrator
+## activity
+Set the bot activity.
+- Usage: `/activity <type>`
+- Default Permission: Administrator
 
-## setlogchat
-Set the channel that logs Minecraft activity.
-- Usage: `/setlogchat <Channel: channel>`
-- Permission: Administrator
+## alts
+Manage the alt tracker.
+- Default Permission: Administrator
+### link
+Link two accounts as alts.
+- Usage: `/alts link <parent> <child>`
+### get
+Get the alts of an account.
+- Usage: `/alts get <user>`
 
-## setwhitelist
-Set the channel that whitelists players.
-- Usage: `/setwhitelist <Channel: channel>`
-- Permission: Administrator
+## balance
+Get your current balance.
+- Usage: `/balance [member]`
 
-## setrole
-Set a role.
-- Usage: `/setrole <String: type> <Role: role>`
-- Permission: Administrator
+## broadcast
+Broadcast a message to the Minecraft server.
+- Usage: `/broadcast <message>`
+- Default Permission: Administrator
+
+## daily
+Claim your daily streak allowance.
+- Usage: `/daily`
+
+## economy
+Manage the Discord economy.
+### shop
+Manage the shop.
+  #### name
+  Get or set the name of the shop.
+  - Usage: `/economy shop name [new-name]`
+### items
+Manage items.
+  #### list
+  List all items.
+  - Usage: `/economy items list`
+  #### edit
+  Edit an  item.
+  - Usage: `/economy items edit <id>`
+  #### add
+  Create a new item.
+  - Usage: `/economy items add <name> <description>`
+  #### remove
+  Permanently remove an item.
+  - Usage: `/economy items remove <id>`
+### users
+Manage users.
+  #### balance
+  Get or set the balance of a user.
+  - Usage: `/economy users balance [new-balance]`
+  #### get-items
+  Manage the items of a user.
+  - Usage: `/economy users get-items <user>`
+  #### set-items
+  Set the quantity of an item held by a user.
+  - Usage: `/economy users set-items <user> <id> <new-quantity>`
+  #### daily-streak
+  Get or set the daily streak of a user.
+  - Usage: `/economy users daily-streak <user> [new-value]`
+- Default Permission: Administrator
+
+## ecostats
+Get your stats.
+- Usage: `/ecostats`
+
+## infractions
+Get the infractions of a user.
+- Usage: `/infractions <user>`
+- Default Permission: Administrator
+
+## inventory
+View your inventory.
+- Usage: `/inventory`
+
+## link
+Link a Discord account to a Minecraft account.
+- Usage: `/link <user> <username>`
+- Default Permission: Administrator
 
 ## list
 List online players.
 - Usage: `/list`
 
-## tempban
-Tempban an online player from the Minecraft server.
-- Usage: `/tempban <String: username> <Int: hours> <String: reason>`
-- Permission: Administrator
-
 ## msg
 Message a player on the Minecraft server.
-- Usage: `/msg <String: username> <String: message>`
-
-## activity
-Set the bot activity. This does not save through restarts!
-- Usage: `/activity <String: type> <String: activity>`
-- Permission: Administrator
-
-## broadcast
-Broadcast a message to the Minecraft server.
-- Usage: `/broadcast <String: message>`
-- Permission: Administrator
+- Usage: `/msg <username> <message>`
 
 ## panic
-Kick all players from the server and set the player limit to 0. This will _not_ ask for confirmation.
+Kick all players from the server and set the player limit to 0.
 - Usage: `/panic`
-- Permission: Administrator
+- Default Permission: Administrator
 
-## link
-Link a Discord account to a Minecraft account.
-- Usage: `/link <User: user> <String: username>`
-- Permission: Administrator
+## resourcepackupdate
+Update the resource pack hash to prompt clients to download the pack.
+- Usage: `/resourcepackupdate`
+- Default Permission: Administrator
+
+## schedulerestart
+Schedule a server restart when no players are online.
+- Usage: `/schedulerestart`
+- Default Permission: Administrator
+
+## setgamechat
+Set the channel that game chat occurs in.
+- Usage: `/setgamechat <channel>`
+- Default Permission: Administrator
+
+## setlogchat
+Set the channel that logs Minecraft activity.
+- Usage: `/setlogchat <channel>`
+- Default Permission: Administrator
+
+## setrole
+Set a role.
+- Usage: `/setrole <type> <role>`
+- Default Permission: Administrator
+
+## setwhitelist
+Set the channel that whitelists players.
+- Usage: `/setwhitelist <channel>`
+- Default Permission: Administrator
+
+## shop
+Access the shop.
+- Usage: `/shop`
+
+## toggleweb
+Toggle the web whitelist system on or off.
+- Usage: `/toggleweb`
+- Default Permission: Administrator
+
+## unwhitelist
+Remove a user from the whitelist.
+- Usage: `/unwhitelist <username> [ban?]`
+- Default Permission: Administrator
 
 ## user
 Get the details of a user.
-- Usage: `/user <User: user>`
-- Permission: Administrator
+- Usage: `/user <user>`
+- Default Permission: Administrator
 
 ## warn
 Warn a member.
-- Usage: `/warn <User: member> <Int: value> <Bool: silent> [String: reason]`
-- Permission: Administrator
+- Usage: `/warn <member> <value> <silent?> [reason]`
+- Default Permission: Administrator
 
-## alts
-Manage the alt tracker.
-- Usage: `/alts [link <User: parent> <User: child> | get <User: user>]`
-- Permission: Administrator
-
-## infractions
-- Usage: `/infractions <User: user>`
-- Permission: Administrator
+## work
+Work for a paycheck!
+- Usage: `/work`
