@@ -17,6 +17,6 @@ Items can do the any of following on use:
 
 Users can gain currency by claiming daily rewards and working.
 
-Users can claim a daily reward every 24 hours. If they claim their reward before 48 hours after their last, they can build a streak. The daily reward is configured by `dailyBaseAmount` and the steak multiplier is configured by `dailyStreakMultiplier` in `config.yml`.
+Users can claim a daily reward once every day. The current day changes at the system's midnight. If they claim their reward before the day after the day after their claim, they can build a streak. The daily reward is configured by `dailyBaseAmount` and the steak multiplier is configured by `dailyStreakMultiplier` in `config.yml`.
 
 Users can work once every hour. The work reward is configured by `workReward`.
