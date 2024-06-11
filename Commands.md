@@ -198,6 +198,10 @@ Get the alts of an account.
 Get your current balance.
 - Usage: `/balance [member]`
 
+## baltop
+Get the balances of the richest members.
+- Usage: `/baltop`
+
 ## broadcast
 Broadcast a message to the Minecraft server.
 - Usage: `/broadcast <message>`
