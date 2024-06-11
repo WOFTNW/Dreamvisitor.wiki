@@ -9,6 +9,16 @@ Sends a message to all operators.
 Toggle whether messages from the Discord chat bridge appear in your chat.
 - Usage: `/discord`
 
+## dreamvisitor
+### reload
+Reload Dreamvisitor's config file from disk.
+- Usage: `/dreamvisitor reload`
+- Permission: Operator
+### manage
+Read from or write to the Dreamvisitor configuration.
+- Usage: `/dreamvisitor manage <key> [value]`
+- Permission: Operator
+
 ## dvset
 Manage your Dreamvisitor settings.
 - Usage: `/dvset`
