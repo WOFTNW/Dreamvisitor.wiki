@@ -289,6 +289,10 @@ Schedule a server restart when no players are online.
 - Usage: `/schedulerestart`
 - Default Permission: Administrator
 
+## seen
+See when someone was last on the Minecraft server.
+- Usage: `/seen <user>`
+
 ## setgamechat
 Set the channel that game chat occurs in.
 - Usage: `/setgamechat <channel>`
