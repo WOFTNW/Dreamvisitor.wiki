@@ -51,20 +51,6 @@ triberoles:
   - 964773212321882132
   - 660599708145942581
 
-# Images for each of the tribes.
-# Used for the royalty board and log messages.
-tribe-emblems:
-  - https://cdn.discordapp.com/emojis/1059550841939431434.webp?size=44&quality=lossless
-  - https://cdn.discordapp.com/emojis/848783045960269855.webp?size=44&quality=lossless
-  - https://cdn.discordapp.com/emojis/1059550991025971342.webp?size=44&quality=lossless
-  - https://cdn.discordapp.com/emojis/848783194912587798.webp?size=44&quality=lossless
-  - https://cdn.discordapp.com/emojis/848782864060514395.webp?size=44&quality=lossless
-  - https://cdn.discordapp.com/emojis/848783641080233984.webp?size=44&quality=lossless
-  - https://cdn.discordapp.com/emojis/848781744315826196.webp?size=44&quality=lossless
-  - https://cdn.discordapp.com/emojis/848783311815573554.webp?size=44&quality=lossless
-  - https://cdn.discordapp.com/emojis/1059550024704463019.webp?size=44&quality=lossless
-  - https://cdn.discordapp.com/emojis/848781745038163978.webp?size=44&quality=lossless
-
 # Whether chat is paused or not.
 # This can be toggled in Minecraft with /pausechat
 # Default: false
@@ -139,11 +125,11 @@ workReward: 20.00
 # The multiplier of the distance weight when choosing mail delivery locations.
 # Takes the ratio (between 0 and 1) of the distance to the maximum distance between locations,
 #   multiplies it by this value, and adds it to the mail location weight.
-# This weight is used to randomly choose a mail location to deliver to in order to provide a realistic
+# This weight is used to randomly choose a mail location to deliver to provide a realistic
 #   relationship between delivery locations.
 # At 0, distance has no effect on location selection.
-# At 1, the weight will have slight effect on the location selection.
-# At 10, the weight will have significant effect on the location selection.
+# At 1, the weight will have a slight effect on the location selection.
+# At 10, the weight will have a significant effect on the location selection.
 # The weight is applied inversely, making closer distances worth more than further distances.
 # Default: 1.00
 mailDeliveryLocationSelectionDistanceWeightMultiplier: 1.00
@@ -154,4 +140,19 @@ mailDeliveryLocationSelectionDistanceWeightMultiplier: 1.00
 # At 1, the reward given will be the distance in blocks.
 # Default: 0.05
 mailDistanceToRewardMultiplier: 0.05
+
+# The current in-universe year.
+# This will be incremented by Dreamvisitor automatically.
+# Default: 0
+currentYear: 0
+
+# The number of minutes in an in-universe year.
+# Default: 43200
+minutesPerYear: 43200
+
+# The last time the year was updated.
+# This is used to keep time accurately, even if the server goes offline.
+# Do not change this value.
+# Default: 0
+lastUpdateMilli: 0
 ```
