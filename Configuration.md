@@ -14,8 +14,9 @@ bot-token: BOT_TOKEN
 
 # Website URL
 # The URL for the whitelisting website.
-# Default: "https://woftnw.duckdns.org"
-website-url: "https://woftnw.duckdns.org"
+# Used to restrict requests not from the specified website to prevent abuse.
+# Default: "https://www.woftnw.org"
+website-url: "https://www.woftnw.org"
 
 # Whether web whitelisting is enabled or not
 # This can be set with the /toggleweb Discord command.
@@ -72,7 +73,7 @@ playerlimit: -1
 disablepvp: false
 
 # The location of the recorded hub.
-# This can be set in Minecraft with /sethub
+# This should be set in Minecraft with /sethub
 # Default: none
 hubLocation: none
 
@@ -155,4 +156,9 @@ minutesPerYear: 43200
 # Do not change this value.
 # Default: 0
 lastUpdateMilli: 0
+
+# The repository path of the server resource pack.
+# Dreamvisitor will pull the first artifact from the latest release on pack update.
+# Default: "WOFTNW/Dragonspeak"
+resourcePackRepo: "WOFTNW/Dragonspeak"
 ```
