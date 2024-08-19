@@ -5,6 +5,10 @@ Sends a message to all operators.
 - Usage: `/aradio <message>...`
 - Permission: Operator
 
+## chatback
+Reply to Discord messages.
+- Usage: `/chatback [messageID]`
+
 ## discord
 Toggle whether messages from the Discord chat bridge appear in your chat.
 - Usage: `/discord`
@@ -280,7 +284,7 @@ Kick all players from the server and set the player limit to 0.
 - Default Permission: Administrator
 
 ## resourcepackupdate
-Update the resource pack hash to prompt clients to download the pack.
+Update the resource pack URL and hash to prompt clients to download the pack.
 - Usage: `/resourcepackupdate`
 - Default Permission: Administrator
 
@@ -340,3 +344,7 @@ Warn a member.
 ## work
 Work for a paycheck!
 - Usage: `/work`
+
+## year
+Get the current in-universe year.
+- Usage: `/year`
