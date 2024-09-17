@@ -8,7 +8,7 @@
 
 **The Details**
 
-- [[Item Blacklist]]
+- [[Item Banlist]]
 - [[Log Channel]]
 - [[Automatic Whitelist | Whitelisting]]
 - [[Soft Whitelist]]
