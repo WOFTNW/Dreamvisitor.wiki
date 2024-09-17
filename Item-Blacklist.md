@@ -1,3 +1,0 @@
-`/itemblacklist` will open a chest-like inventory. Items placed in this container will be saved in their place and players with matching items will have them automatically removed from non-operator player inventories. **This removal is permanent.** Be cautious of items you add.
-
-Items are only removed if the data is an exact match. If you put a potato into the blacklist GUI, potatoes that have been renamed or enchanted will not be removed.
