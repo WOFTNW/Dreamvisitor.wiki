@@ -1,25 +1,25 @@
 # Minecraft
 
 ## aradio
-Sends a message to all operators.
+Send a message to all operators.
 - Usage: `/aradio <message>...`
 - Permission: Operator
 
 ## chatback
-Reply to Discord messages.
-- Usage: `/chatback [messageID]`
+Reply to Discord messages. Used internally with `message_id` argument to record which message to reply to. Use without `message_id` to cancel a chatback.
+- Usage: `/chatback [message_id]`
 
 ## discord
-Toggle whether messages from the Discord chat bridge appear in your chat.
+Toggle whether messages from the Discord chat bridge appear in your chat. This can also be adjusted with `/dvset`.
 - Usage: `/discord`
 
 ## dreamvisitor
 ### reload
-Reload Dreamvisitor's config file from disk.
+Reload Dreamvisitor's configuration from the file on disk.
 - Usage: `/dreamvisitor reload`
 - Permission: Operator
 ### manage
-Read from or write to the Dreamvisitor configuration.
+View or modify the Dreamvisitor configuration.
 - Usage: `/dreamvisitor manage <key> [value]`
 - Permission: Operator
 
@@ -29,7 +29,7 @@ Manage your Dreamvisitor settings.
 - Permission: `/dreamvisitor.userset`
 
 ## hub
-Teleport entities to the hub location.
+Teleport yourself entities to the hub location. If you have an entity on a lead, the entity will teleport with you below the normal hub location.
 - Usage: `/hub`
 - Permission: `dreamvisitor.hub`
 - Usage: `/hub [entities]`
@@ -41,20 +41,22 @@ Swap between two different inventories.
 - Permission: `dreamvisitor.invswap`
 
 ## itembanlist
-Open the item ban list inventory GUI
+Open the item ban list inventory GUI.
 - Usage: `/itembanlist`
 - Permission: `dreamvisitor.itembanlist`
 
 ## moonglobe
-Create and remove moon globes to/from players.
+Create and remove moon globes.
 - Permission: `dreamvisitor.moonglobes`
 ### remove
+Remove moon globes from players.
 - Usage: `/moonglobe remove <players>`
 ### create
+Give players moon globes.
 - Usage: `/moonglobe create <players> <location> <maxDistance>`
 
 ## panic
-Kicks all non-operators from the server and sets the player limit to 0.
+Kick all non-operators from the server and sets the player limit to 0.
 - Usage: `/panic`
 - Permission: `dreamvisitor.panic`
 
@@ -64,22 +66,30 @@ Manage the mail economy mini-game system.
 - Usage: `/parcel cancel`
 - Permission: `dreamvisitor.mail.play`
 ### locations
+Add, remove, and list locations.
 - Permission: `dreamvisitor.mail.play`
   #### add
-  - Usage: `/parcel locations add <position> <name> <weight> <homeTribe>`
+  Add a delivery location. `name` cannot contain spaces, but underscores will be replaced with spaces when displayed to players. `weight` determines the likelihood of the location being chosen. At 0, it will never be chosen. At 4, it is quite likely to be chosen. `home_tribe` determines only which names will appear on parcels to or from this location.
+  - Usage: `/parcel locations add <position> <name> <weight> <home_tribe>`
   #### remove
+  Remove a delivery location.
   - Usage: `/parcel locations remove <name>`
   #### list
+  List all mail delivery locations.
   - Usage: `/parcel locations list`
 ### delivery
 - Permission: `dreamvisitor.mail.play`
   #### terminal
+  Give a player a parcel or allow players to deliver parcels to a location within 10 blocks.
   - Usage: `/parcel delivery terminal <players>`
   #### add
+  Create deliveries for players.
   - Usage: `/parcel delivery add <players> <start> <end>`
   #### remove
-  - Usage: `/parcel delivery add <remove>`
+  Cancel deliveries for players.
+  - Usage: `/parcel delivery remove <players>`
   #### list
+  List ongoing deliveries.
   - Usage: `/parcel delivery list`
 
 ## pausebypass
@@ -109,7 +119,7 @@ Send a message to all other players who can access the radio.
 
 ## sandbox
 Manage players' access to Sandbox Mode.
-- Usage: `/sandbox <player> [on | off]`
+- Usage: `/sandbox <players> [on | off]`
 - Permission: `dreamvisitor.sandbox`
 
 ## schedulerestart
@@ -118,17 +128,17 @@ Schedule the server to restart when no players are online.
 - Permission: Operator
 
 ## setback
-Set a player's last EssentialsX location.
+Set a player's last EssentialsX location. If no world is specified, the current world is assumed. If no rotation is specified, none will be applied. If no location is specified, the execution position will be used.
 - Usage: `/setback <players> [location] [rotation] [world]`
 - Permission: `dreamvisitor.setback`
 
 ## sethub
-Set the location to teleport to when executing /hub.
+Set the location to teleport to when executing /hub. If no world is specified, the current world is assumed. If no rotation is specified, none will be applied. If no location is specified, the execution block position will be used.
 - Usage: `/sethub [location] [rotation] [world]`
 - Permission: Operator
 
 ## setmotd
-Set or reset the server MOTD.
+Change or reset the server MOTD.
 - Usage: `/setmotd [newMotd...]`
 - Permission: `dreamvisitor.setmotd`
 
@@ -136,24 +146,29 @@ Set or reset the server MOTD.
 Manage the soft whitelist.
 - Permission: `dreamvisitor.softwhitelist`
 ### add
+Add a player to the soft whitelist.
 - Usage: `/softwhitelist add <player>`
 ### remove
+Remove a player from the soft whitelist.
 - Usage: `/softwhitelist remove <player>`
 ### list
+List all players on the soft whitelist.
 - Usage: `/softwhitelist list`
 ### on
+Enable the soft whitelist.
 - Usage: `/softwhitelist on`
 ### off
+Disable the soft whitelist.
 - Usage: `/softwhitelist off`
 
 ## synctime
-Sync time across all worlds.
+Sync time across all worlds. All other worlds will match the specified world's time. If no world is specified, the execution location is used to infer the world.
 - Usage: `/synctime [world]`
 - Permission: `dreamvisitor.synctime`
 
 ## tagradio
 Send a message to all players with a given tag.
-- Usage: `/tagradio <tag> <message>`
+- Usage: `/tagradio <tag> <message>...`
 - Permission: `dreamvisitor.tagradio`
 
 ## togglepvp
