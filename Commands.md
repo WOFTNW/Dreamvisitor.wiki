@@ -5,6 +5,11 @@ Send a message to all operators.
 - Usage: `/aradio <message>...`
 - Permission: Operator
 
+## autorestart
+Schedule the server to restart when no players are online.
+- Usage: `/autorestart`
+- Permission: Operator
+
 ## chatback
 Reply to Discord messages. Used internally with `message_id` argument to record which message to reply to. Use without `message_id` to cancel a chatback.
 - Usage: `/chatback [message_id]`
@@ -122,11 +127,6 @@ Manage players' access to Sandbox Mode.
 - Usage: `/sandbox <players> [on | off]`
 - Permission: `dreamvisitor.sandbox`
 
-## schedulerestart
-Schedule the server to restart when no players are online.
-- Usage: `/schedulerestart`
-- Permission: Operator
-
 ## setback
 Set a player's last EssentialsX location. If no world is specified, the current world is assumed. If no rotation is specified, none will be applied. If no location is specified, the execution position will be used.
 - Usage: `/setback <players> [location] [rotation] [world]`
@@ -190,6 +190,11 @@ Unwax the sign you are looking at.
 Get details of a player, online or offline.
 - Usage: `/user <player>`
 - Permission: `dreamvisitor.user`
+
+## velocity
+Apply velocity to entities.
+- Usage: `/velocity <entities> <vector> [replace]`
+- Permission: `dreamvisitor.velocity`
 
 ## zoop
 Sends a fake leave message to Discord and hides you from the list command.
