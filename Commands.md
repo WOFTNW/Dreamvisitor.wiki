@@ -218,6 +218,11 @@ Link two accounts as alts.
 Get the alts of an account.
 - Usage: `/alts get <user>`
 
+## autorestart
+Schedule a server restart when no players are online.
+- Usage: `/autorestart`
+- Default Permission: Administrator
+
 ## balance
 Get your current balance.
 - Usage: `/balance [member]`
@@ -306,11 +311,6 @@ Kick all players from the server and set the player limit to 0.
 ## resourcepackupdate
 Update the resource pack URL and hash to prompt clients to download the pack.
 - Usage: `/resourcepackupdate`
-- Default Permission: Administrator
-
-## schedulerestart
-Schedule a server restart when no players are online.
-- Usage: `/schedulerestart`
 - Default Permission: Administrator
 
 ## seen
