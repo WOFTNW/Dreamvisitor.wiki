@@ -19,4 +19,6 @@
 - [[Infraction Tracker]]
 - [[Mail System]]
 - [[Discord Economy]]
+- [[Command Scheduler]]
+- [[Inactivity Taxes]]
 - [[Other]]
