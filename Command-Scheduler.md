@@ -1,5 +1,3 @@
-# Dreamvisitor Command Scheduler Wiki
-
 ## Table of Contents
 
 - [Introduction](#introduction)
